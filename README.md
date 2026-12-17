@@ -66,16 +66,16 @@
 # 🚀 Featured Projects
 
 ### 🏢 Enterprise Applications – GERMANEXPERTS
-- GE HCM – Human Capital Management
-- GE Mobile Admin
-- GE Motors
-- GE Technician Application
-- GE Customer Portal
-- GE Office Assistance
-- GE Academy
-- GE External Modules – Digital Signature, Inspection Reports, Video Enhancer, and more.
+- HCM – Human Capital Management
+- Mobile Admin
+- Motors
+- Technician Application
+- Customer Portal
+- Office Assistance
+- Academy
+- External Modules – Digital Signature, Inspection Reports, Video Enhancer, and more.
 
-### 🤖 KV CRM – AI-Powered Dynamic Application Builder
+### 🤖 MANI CRM – AI-Powered Dynamic Application Builder
 - Dynamic Forms and Module Builder
 - Dynamic Reports and Dashboards
 - Application and Access Management
@@ -85,7 +85,7 @@
 
 **Technologies:** Angular, Node.js, Express.js, MongoDB, ChatGPT, Claude, Ollama.
 
-### 🏨 KV CRM – Hotel Booking Application
+### 🏨 MANI CRM – Hotel Booking Application
 - Room and Guest Management
 - Reservation Management
 - Check-in and Check-out
