@@ -98,7 +98,7 @@
 ### 📝 Exemo – Examination Management System
 Developed and maintained frontend and backend features across 10+ administration panels at Carevigil Technologies Private Limited.
 
-**Technologies:** Angular, React, Node.js, Express.js, MongoDB, MySQL.
+**Technologies:** Angular, React, Node.js, Express.js, MongoDB, PostgreSQL.
 
 ---
 
