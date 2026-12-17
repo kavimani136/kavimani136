@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Manikandan P
 
-### 🚀 Senior Full Stack Developer | Angular | React | Node.js | MongoDB | Postgresql | AI Integration
+### 🚀 Senior Full Stack Developer | Angular | React | Node.js | MongoDB | PostgreSQL | AI Integration
 
 💼 Senior Full Stack Developer at **GERMANEXPERTS**  
 📍 Salem, Tamil Nadu, India  
@@ -18,7 +18,7 @@
 
 🌱 I'm currently learning and experimenting with AI-powered application development, intelligent automation, and advanced software architecture.
 
-💬 Ask me about Angular, React, JavaScript, TypeScript, Node.js, Express.js, MongoDB, MySQL, REST API Development, JWT Authentication, API Security, and Full Stack Development.
+💬 Ask me about Angular, React, JavaScript, TypeScript, Node.js, Express.js, MongoDB, PostgreSQL, REST API Development, JWT Authentication, API Security, and Full Stack Development.
 
 ⚡ Fun fact: I enjoy building complete applications from scratch, solving real-world business problems, and turning ideas into working software products with the help of AI tools.
 
